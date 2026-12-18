@@ -1,0 +1,45 @@
+{
+  "jobTitle": "Senior Backend Engineer",
+  "company": "Meridian Analytics GmbH",
+  "location": {
+    "city": "Frankfurt",
+    "country": "Germany",
+    "remote": "hybrid"
+  },
+  "seniority": "Senior",
+  "mustHave": [
+    "Java",
+    "Kotlin",
+    "SQL",
+    "PostgreSQL",
+    "Kafka",
+    "REST APIs",
+    "AWS",
+    "Docker",
+    "Kubernetes"
+  ],
+  "niceToHave": [
+    "Elasticsearch",
+    "Terraform",
+    "CI/CD",
+    "Scrum"
+  ],
+  "languages": [
+    "German",
+    "English"
+  ],
+  "industry": "Software / IT",
+  "employmentType": "Full-time",
+  "summary": "Meridian Analytics GmbH builds a cloud analytics platform for logistics companies. Our team in Frankfurt (hybrid, three days in the office) is growing and we are looking for a Senior Backend Engineer.",
+  "peerCompanies": [
+    "SAP",
+    "Siemens",
+    "Bosch",
+    "Zalando",
+    "Delivery Hero",
+    "Celonis",
+    "Personio",
+    "Deutsche Telekom"
+  ],
+  "sourceUrl": "http://localhost:3103/samples/advert-senior-backend.html"
+}

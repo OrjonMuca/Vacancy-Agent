@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vacancy setup agent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Vacancy setup agent</h1>
+    <p>Send one message with a job advert link. The agent runs all seven steps by itself and puts every result on this page.</p>
+  </div>
+  <div class="badges" id="badges" aria-live="polite"></div>
+</header>
+
+<form id="cmd" class="command" autocomplete="off">
+  <label for="msg" class="sr">Message to the agent</label>
+  <input id="msg" name="msg" type="text" spellcheck="false" placeholder="New role: https://example.com/jobs/senior-engineer" required>
+  <button id="run" type="submit" class="primary">Run agent</button>
+  <div class="cmd-extra">
+    <button type="button" id="sample" class="link">Use the sample advert</button>
+    <details>
+      <summary>Options</summary>
+      <div class="opts">
+        <label>Commute limit (minutes)
+          <input id="commute" type="number" min="10" max="120" value="40">
+        </label>
+        <label>Candidates to find
+          <input id="pool" type="number" min="8" max="150" value="24">
+        </label>
+      </div>
+    </details>
+  </div>
+</form>
+
+<div id="fatal" class="banner error" role="alert" hidden></div>
+
+<main class="layout">
+  <aside class="rail-wrap" aria-label="Progress">
+    <div class="rail-head">
+      <h2>Progress</h2>
+      <span id="count">Waiting for a message</span>
+    </div>
+    <ol class="rail" id="rail"></ol>
+    <details id="warnbox" hidden>
+      <summary>Notes from this run</summary>
+      <ul id="warnings"></ul>
+    </details>
+  </aside>
+
+  <section class="results" aria-label="Results">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div id="panel" class="panel" role="tabpanel"></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

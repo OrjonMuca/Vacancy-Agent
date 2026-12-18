@@ -1,0 +1,45 @@
+{
+  "alternativeTitles": [
+    {
+      "title": "Software Developer",
+      "language": "en",
+      "why": "Common market equivalent / seniority variant (offline suggestion)"
+    },
+    {
+      "title": "Softwareentwickler",
+      "language": "de",
+      "why": "Common market equivalent / seniority variant (offline suggestion)"
+    },
+    {
+      "title": "Software Engineer",
+      "language": "en",
+      "why": "Common market equivalent / seniority variant (offline suggestion)"
+    },
+    {
+      "title": "Application Developer",
+      "language": "en",
+      "why": "Common market equivalent / seniority variant (offline suggestion)"
+    },
+    {
+      "title": "Lead Backend Engineer",
+      "language": "en",
+      "why": "Common market equivalent / seniority variant (offline suggestion)"
+    },
+    {
+      "title": "Principal Backend Engineer",
+      "language": "en",
+      "why": "Common market equivalent / seniority variant (offline suggestion)"
+    },
+    {
+      "title": "Backend Engineer Specialist",
+      "language": "en",
+      "why": "Common market equivalent / seniority variant (offline suggestion)"
+    },
+    {
+      "title": "Backend Engineer Consultant",
+      "language": "en",
+      "why": "Common market equivalent / seniority variant (offline suggestion)"
+    }
+  ],
+  "booleanSearch": "(\"Senior Backend Engineer\" OR \"Software Developer\" OR \"Softwareentwickler\" OR \"Software Engineer\" OR \"Application Developer\" OR \"Lead Backend Engineer\" OR \"Principal Backend Engineer\") AND (\"Java\" OR \"Kotlin\" OR \"SQL\" OR \"PostgreSQL\")"
+}

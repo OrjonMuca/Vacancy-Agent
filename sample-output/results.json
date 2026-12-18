@@ -1,0 +1,1169 @@
+{
+  "profile": {
+    "jobTitle": "Senior Backend Engineer",
+    "company": "Meridian Analytics GmbH",
+    "location": {
+      "city": "Frankfurt",
+      "country": "Germany",
+      "remote": "hybrid"
+    },
+    "seniority": "Senior",
+    "mustHave": [
+      "Java",
+      "Kotlin",
+      "SQL",
+      "PostgreSQL",
+      "Kafka",
+      "REST APIs",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "niceToHave": [
+      "Elasticsearch",
+      "Terraform",
+      "CI/CD",
+      "Scrum"
+    ],
+    "languages": [
+      "German",
+      "English"
+    ],
+    "industry": "Software / IT",
+    "employmentType": "Full-time",
+    "summary": "Meridian Analytics GmbH builds a cloud analytics platform for logistics companies. Our team in Frankfurt (hybrid, three days in the office) is growing and we are looking for a Senior Backend Engineer.",
+    "peerCompanies": [
+      "SAP",
+      "Siemens",
+      "Bosch",
+      "Zalando",
+      "Delivery Hero",
+      "Celonis",
+      "Personio",
+      "Deutsche Telekom"
+    ],
+    "sourceUrl": "http://localhost:3103/samples/advert-senior-backend.html"
+  },
+  "origin": {
+    "name": "Frankfurt",
+    "country": "Germany",
+    "lat": 50.11,
+    "lon": 8.682
+  },
+  "candidates": [
+    {
+      "name": "Julia",
+      "surname": "Krause",
+      "linkedin": "https://www.linkedin.com/in/julia-krause-f76c-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Siemens",
+      "workEmail": "julia.krause@siemens.example",
+      "country": "Germany",
+      "city": "Bad Homburg",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "Docker",
+        "Stakeholder management"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "Romanian"
+      ],
+      "tier": "local",
+      "commuteMin": 23,
+      "distanceFromOfficeMin": 23,
+      "source": "sample"
+    },
+    {
+      "name": "Nadia",
+      "surname": "Rahman",
+      "linkedin": "https://www.linkedin.com/in/nadia-rahman-406f-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Personio",
+      "workEmail": "nadia.rahman@personio.example",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "PostgreSQL",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Agile"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "local",
+      "commuteMin": 0,
+      "distanceFromOfficeMin": 0,
+      "source": "sample"
+    },
+    {
+      "name": "Tobias",
+      "surname": "Huber",
+      "linkedin": "https://www.linkedin.com/in/tobias-huber-966b-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Siemens",
+      "workEmail": "tobias.huber@siemens.example",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "CI/CD",
+        "Scrum"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "local",
+      "commuteMin": 0,
+      "distanceFromOfficeMin": 0,
+      "source": "sample"
+    },
+    {
+      "name": "Lena",
+      "surname": "Wolf",
+      "linkedin": "https://www.linkedin.com/in/lena-wolf-cbcd-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Delivery Hero",
+      "workEmail": "lena.wolf@delivery-hero.example",
+      "country": "Germany",
+      "city": "Darmstadt",
+      "skills": [
+        "SQL",
+        "Kafka",
+        "REST APIs",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Scrum",
+        "Agile"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "local",
+      "commuteMin": 39,
+      "distanceFromOfficeMin": 39,
+      "source": "sample"
+    },
+    {
+      "name": "Piotr",
+      "surname": "Petrova",
+      "linkedin": "https://www.linkedin.com/in/piotr-petrova-0b4e-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Personio",
+      "workEmail": "piotr.petrova@personio.example",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "skills": [
+        "Java",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "local",
+      "commuteMin": 0,
+      "distanceFromOfficeMin": 0,
+      "source": "sample"
+    },
+    {
+      "name": "Florian",
+      "surname": "Huber",
+      "linkedin": "https://www.linkedin.com/in/florian-huber-0c17-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Deutsche Telekom",
+      "workEmail": "",
+      "country": "Germany",
+      "city": "Offenbach",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs",
+        "Docker",
+        "Elasticsearch",
+        "Terraform",
+        "Scrum"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "local",
+      "commuteMin": 13,
+      "distanceFromOfficeMin": 13,
+      "source": "sample"
+    },
+    {
+      "name": "Moritz",
+      "surname": "Krause",
+      "linkedin": "https://www.linkedin.com/in/moritz-krause-7328-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "SAP",
+      "workEmail": "moritz.krause@sap.example",
+      "country": "Germany",
+      "city": "Darmstadt",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "Agile"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "local",
+      "commuteMin": 39,
+      "distanceFromOfficeMin": 39,
+      "source": "sample"
+    },
+    {
+      "name": "Jonas",
+      "surname": "Hartmann",
+      "linkedin": "https://www.linkedin.com/in/jonas-hartmann-0754-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "SAP",
+      "workEmail": "jonas.hartmann@sap.example",
+      "country": "Germany",
+      "city": "Bad Homburg",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "Terraform",
+        "CI/CD"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "local",
+      "commuteMin": 23,
+      "distanceFromOfficeMin": 23,
+      "source": "sample"
+    },
+    {
+      "name": "Felix",
+      "surname": "Hartmann",
+      "linkedin": "https://www.linkedin.com/in/felix-hartmann-bdc7-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Zalando",
+      "workEmail": "",
+      "country": "Germany",
+      "city": "Cologne",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "CI/CD",
+        "Scrum",
+        "Mentoring"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 203,
+      "source": "sample"
+    },
+    {
+      "name": "Sophie",
+      "surname": "Werner",
+      "linkedin": "https://www.linkedin.com/in/sophie-werner-3e62-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Zalando",
+      "workEmail": "",
+      "country": "Switzerland",
+      "city": "Bern",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Mentoring"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "French"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 477,
+      "source": "sample"
+    },
+    {
+      "name": "Nina",
+      "surname": "Richter",
+      "linkedin": "https://www.linkedin.com/in/nina-richter-35e6-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "SAP",
+      "workEmail": "nina.richter@sap.example",
+      "country": "Germany",
+      "city": "Munich",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "Terraform",
+        "Scrum"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 400,
+      "source": "sample"
+    },
+    {
+      "name": "Lukas",
+      "surname": "Neumann",
+      "linkedin": "https://www.linkedin.com/in/lukas-neumann-6574-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "SAP",
+      "workEmail": "lukas.neumann@sap.example",
+      "country": "Germany",
+      "city": "Bonn",
+      "skills": [
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "Stakeholder management"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 177,
+      "source": "sample"
+    },
+    {
+      "name": "Felix",
+      "surname": "Schäfer",
+      "linkedin": "https://www.linkedin.com/in/felix-schafer-cde3-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Siemens",
+      "workEmail": "",
+      "country": "Germany",
+      "city": "Bonn",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Stakeholder management"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "Hindi"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 177,
+      "source": "sample"
+    },
+    {
+      "name": "Maximilian",
+      "surname": "Hoffmann",
+      "linkedin": "https://www.linkedin.com/in/maximilian-hoffmann-a2d8-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Bosch",
+      "workEmail": "maximilian.hoffmann@bosch.example",
+      "country": "Switzerland",
+      "city": "Baden",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "AWS",
+        "Terraform",
+        "Scrum"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 388,
+      "source": "sample"
+    },
+    {
+      "name": "Aylin",
+      "surname": "Yilmaz",
+      "linkedin": "https://www.linkedin.com/in/aylin-yilmaz-7659-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Personio",
+      "workEmail": "aylin.yilmaz@personio.example",
+      "country": "Germany",
+      "city": "Würzburg",
+      "skills": [
+        "Java",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "Docker",
+        "CI/CD",
+        "Scrum"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 132,
+      "source": "sample"
+    },
+    {
+      "name": "Arjun",
+      "surname": "Ionescu",
+      "linkedin": "https://www.linkedin.com/in/arjun-ionescu-b47d-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Personio",
+      "workEmail": "",
+      "country": "Germany",
+      "city": "Ludwigshafen",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "CI/CD",
+        "Agile"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 99,
+      "source": "sample"
+    },
+    {
+      "name": "Nina",
+      "surname": "Wagner",
+      "linkedin": "https://www.linkedin.com/in/nina-wagner-669e-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Delivery Hero",
+      "workEmail": "nina.wagner@delivery-hero.example",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "skills": [
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 5,
+      "source": "sample"
+    },
+    {
+      "name": "Katharina",
+      "surname": "Schröder",
+      "linkedin": "https://www.linkedin.com/in/katharina-schroder-a42d-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Celonis",
+      "workEmail": "",
+      "country": "Switzerland",
+      "city": "Basel",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Terraform",
+        "CI/CD",
+        "Teamwork"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "French"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 388,
+      "source": "sample"
+    },
+    {
+      "name": "Miriam",
+      "surname": "Klein",
+      "linkedin": "https://www.linkedin.com/in/miriam-klein-6f93-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Celonis",
+      "workEmail": "miriam.klein@celonis.example",
+      "country": "Germany",
+      "city": "Rostock",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "Kafka",
+        "REST APIs",
+        "Docker",
+        "Elasticsearch",
+        "Terraform"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 656,
+      "source": "sample"
+    },
+    {
+      "name": "Clara",
+      "surname": "Schmidt",
+      "linkedin": "https://www.linkedin.com/in/clara-schmidt-c763-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Zalando",
+      "workEmail": "clara.schmidt@zalando.example",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "skills": [
+        "Java",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "Agile"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "French"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 400,
+      "source": "sample"
+    },
+    {
+      "name": "Mei",
+      "surname": "Yilmaz",
+      "linkedin": "https://www.linkedin.com/in/mei-yilmaz-e669-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Siemens",
+      "workEmail": "",
+      "country": "Switzerland",
+      "city": "Lausanne",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "REST APIs",
+        "Kubernetes",
+        "Terraform",
+        "Stakeholder management"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 560,
+      "source": "sample"
+    },
+    {
+      "name": "Matthias",
+      "surname": "Huber",
+      "linkedin": "https://www.linkedin.com/in/matthias-huber-6f79-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Delivery Hero",
+      "workEmail": "matthias.huber@delivery-hero.example",
+      "country": "Switzerland",
+      "city": "Basel",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "Terraform"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "French"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 388,
+      "source": "sample"
+    },
+    {
+      "name": "Jonas",
+      "surname": "Müller",
+      "linkedin": "https://www.linkedin.com/in/jonas-muller-00e8-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Delivery Hero",
+      "workEmail": "jonas.muller@delivery-hero.example",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs",
+        "AWS",
+        "Kubernetes",
+        "Elasticsearch"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 400,
+      "source": "sample"
+    },
+    {
+      "name": "Tim",
+      "surname": "Schröder",
+      "linkedin": "https://www.linkedin.com/in/tim-schroder-5870-sample",
+      "jobTitle": "Senior Backend Engineer",
+      "company": "Deutsche Telekom",
+      "workEmail": "tim.schroder@deutsche-telekom.example",
+      "country": "Germany",
+      "city": "Leipzig",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 387,
+      "source": "sample"
+    },
+    {
+      "name": "Lukas",
+      "surname": "Keller",
+      "linkedin": "https://www.linkedin.com/in/lukas-keller-a30e-sample",
+      "jobTitle": "Softwareentwickler",
+      "company": "Siemens",
+      "workEmail": "lukas.keller@siemens.example",
+      "country": "Switzerland",
+      "city": "Zug",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "Kafka",
+        "REST APIs",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "Terraform"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 430,
+      "source": "sample",
+      "matchedOnAlternativeTitle": true
+    },
+    {
+      "name": "Moritz",
+      "surname": "Weber",
+      "linkedin": "https://www.linkedin.com/in/moritz-weber-d06f-sample",
+      "jobTitle": "Backend Engineer Consultant",
+      "company": "Personio",
+      "workEmail": "",
+      "country": "Germany",
+      "city": "Heilbronn",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs",
+        "AWS",
+        "Docker",
+        "Kubernetes"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 154,
+      "source": "sample",
+      "matchedOnAlternativeTitle": true
+    },
+    {
+      "name": "Felix",
+      "surname": "Meyer",
+      "linkedin": "https://www.linkedin.com/in/felix-meyer-a15c-sample",
+      "jobTitle": "Softwareentwickler",
+      "company": "Siemens",
+      "workEmail": "felix.meyer@siemens.example",
+      "country": "Switzerland",
+      "city": "Lucerne",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "PostgreSQL",
+        "Kafka",
+        "REST APIs",
+        "Docker",
+        "Terraform",
+        "Scrum"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 449,
+      "source": "sample",
+      "matchedOnAlternativeTitle": true
+    },
+    {
+      "name": "Matthias",
+      "surname": "Weber",
+      "linkedin": "https://www.linkedin.com/in/matthias-weber-3a92-sample",
+      "jobTitle": "Principal Backend Engineer",
+      "company": "Delivery Hero",
+      "workEmail": "matthias.weber@delivery-hero.example",
+      "country": "Germany",
+      "city": "Essen",
+      "skills": [
+        "Java",
+        "PostgreSQL",
+        "AWS",
+        "CI/CD"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 252,
+      "source": "sample",
+      "matchedOnAlternativeTitle": true
+    },
+    {
+      "name": "Nadia",
+      "surname": "Garcia",
+      "linkedin": "https://www.linkedin.com/in/nadia-garcia-1f76-sample",
+      "jobTitle": "Principal Backend Engineer",
+      "company": "Delivery Hero",
+      "workEmail": "nadia.garcia@delivery-hero.example",
+      "country": "Germany",
+      "city": "Würzburg",
+      "skills": [
+        "Java",
+        "SQL",
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 132,
+      "source": "sample",
+      "matchedOnAlternativeTitle": true
+    },
+    {
+      "name": "Anna",
+      "surname": "Schröder",
+      "linkedin": "https://www.linkedin.com/in/anna-schroder-3db7-sample",
+      "jobTitle": "Backend Engineer Specialist",
+      "company": "Delivery Hero",
+      "workEmail": "",
+      "country": "Switzerland",
+      "city": "Bern",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch",
+        "Teamwork"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "French",
+        "Polish"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 477,
+      "source": "sample",
+      "matchedOnAlternativeTitle": true
+    },
+    {
+      "name": "Mei",
+      "surname": "Kowalski",
+      "linkedin": "https://www.linkedin.com/in/mei-kowalski-1915-sample",
+      "jobTitle": "Backend Engineer Specialist",
+      "company": "Deutsche Telekom",
+      "workEmail": "mei.kowalski@deutsche-telekom.example",
+      "country": "Germany",
+      "city": "Hamburg",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "Kafka",
+        "REST APIs",
+        "AWS",
+        "Kubernetes",
+        "Elasticsearch",
+        "Terraform",
+        "CI/CD",
+        "Scrum"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 516,
+      "source": "sample",
+      "matchedOnAlternativeTitle": true
+    },
+    {
+      "name": "Maximilian",
+      "surname": "Schwarz",
+      "linkedin": "https://www.linkedin.com/in/maximilian-schwarz-3049-sample",
+      "jobTitle": "Lead Backend Engineer",
+      "company": "Siemens",
+      "workEmail": "",
+      "country": "Germany",
+      "city": "Nuremberg",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "PostgreSQL",
+        "Kafka",
+        "AWS",
+        "Docker",
+        "Elasticsearch",
+        "Agile"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "tier": "dach",
+      "commuteMin": null,
+      "distanceFromOfficeMin": 248,
+      "source": "sample",
+      "matchedOnAlternativeTitle": true
+    }
+  ],
+  "titles": {
+    "alternativeTitles": [
+      {
+        "title": "Software Developer",
+        "language": "en",
+        "why": "Common market equivalent / seniority variant (offline suggestion)"
+      },
+      {
+        "title": "Softwareentwickler",
+        "language": "de",
+        "why": "Common market equivalent / seniority variant (offline suggestion)"
+      },
+      {
+        "title": "Software Engineer",
+        "language": "en",
+        "why": "Common market equivalent / seniority variant (offline suggestion)"
+      },
+      {
+        "title": "Application Developer",
+        "language": "en",
+        "why": "Common market equivalent / seniority variant (offline suggestion)"
+      },
+      {
+        "title": "Lead Backend Engineer",
+        "language": "en",
+        "why": "Common market equivalent / seniority variant (offline suggestion)"
+      },
+      {
+        "title": "Principal Backend Engineer",
+        "language": "en",
+        "why": "Common market equivalent / seniority variant (offline suggestion)"
+      },
+      {
+        "title": "Backend Engineer Specialist",
+        "language": "en",
+        "why": "Common market equivalent / seniority variant (offline suggestion)"
+      },
+      {
+        "title": "Backend Engineer Consultant",
+        "language": "en",
+        "why": "Common market equivalent / seniority variant (offline suggestion)"
+      }
+    ],
+    "booleanSearch": "(\"Senior Backend Engineer\" OR \"Software Developer\" OR \"Softwareentwickler\" OR \"Software Engineer\" OR \"Application Developer\" OR \"Lead Backend Engineer\" OR \"Principal Backend Engineer\") AND (\"Java\" OR \"Kotlin\" OR \"SQL\" OR \"PostgreSQL\")"
+  },
+  "feeders": {
+    "companyResearched": "Meridian Analytics GmbH",
+    "feederCompanies": [
+      {
+        "company": "SAP",
+        "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+        "confidence": "low",
+        "approxShare": "unknown"
+      },
+      {
+        "company": "Siemens",
+        "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+        "confidence": "low",
+        "approxShare": "unknown"
+      },
+      {
+        "company": "Bosch",
+        "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+        "confidence": "low",
+        "approxShare": "unknown"
+      },
+      {
+        "company": "Zalando",
+        "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+        "confidence": "low",
+        "approxShare": "unknown"
+      },
+      {
+        "company": "Delivery Hero",
+        "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+        "confidence": "low",
+        "approxShare": "unknown"
+      },
+      {
+        "company": "Celonis",
+        "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+        "confidence": "low",
+        "approxShare": "unknown"
+      },
+      {
+        "company": "Personio",
+        "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+        "confidence": "low",
+        "approxShare": "unknown"
+      },
+      {
+        "company": "Deutsche Telekom",
+        "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+        "confidence": "low",
+        "approxShare": "unknown"
+      }
+    ],
+    "method": "Offline mode: no web research was run. Peers were taken from a built-in sector list.",
+    "caveats": "Set ANTHROPIC_API_KEY to research where this company’s current staff actually came from."
+  },
+  "counts": {
+    "total": 32,
+    "withEmail": 22,
+    "withoutEmail": 10,
+    "local": 8
+  },
+  "skills": {
+    "required": [
+      {
+        "skill": "Java",
+        "evidence": "Found in requirements section of the advert"
+      },
+      {
+        "skill": "Kotlin",
+        "evidence": "Found in requirements section of the advert"
+      },
+      {
+        "skill": "SQL",
+        "evidence": "Found in requirements section of the advert"
+      },
+      {
+        "skill": "PostgreSQL",
+        "evidence": "Found in requirements section of the advert"
+      },
+      {
+        "skill": "Kafka",
+        "evidence": "Found in requirements section of the advert"
+      },
+      {
+        "skill": "REST APIs",
+        "evidence": "Found in requirements section of the advert"
+      },
+      {
+        "skill": "AWS",
+        "evidence": "Found in requirements section of the advert"
+      },
+      {
+        "skill": "Docker",
+        "evidence": "Found in requirements section of the advert"
+      },
+      {
+        "skill": "Kubernetes",
+        "evidence": "Found in requirements section of the advert"
+      }
+    ],
+    "desirable": [
+      {
+        "skill": "Elasticsearch",
+        "evidence": "Found in nice-to-have section of the advert"
+      },
+      {
+        "skill": "Terraform",
+        "evidence": "Found in nice-to-have section of the advert"
+      },
+      {
+        "skill": "CI/CD",
+        "evidence": "Found in nice-to-have section of the advert"
+      },
+      {
+        "skill": "Scrum",
+        "evidence": "Found in nice-to-have section of the advert"
+      }
+    ]
+  },
+  "post": {
+    "post": "We're hiring: Senior Backend Engineer — Frankfurt, Germany\n\nOne of our clients, a growing company in Software / IT, is looking for a Senior Backend Engineer to join its team (hybrid).\n\nWhat you bring:\n• Java\n• Kotlin\n• SQL\n• PostgreSQL\n• Kafka\n\nInterested, or know someone who would be a great fit? Send me a message or comment below and I’ll share the details.\n\n#hiring #jobopening #senior #backend #engineer #frankfurt",
+    "hashtags": [
+      "hiring",
+      "jobopening",
+      "senior",
+      "backend",
+      "engineer",
+      "frankfurt"
+    ],
+    "bannerPrompt": "Wide LinkedIn banner, 1584×396 px, clean modern recruitment design for a \"Senior Backend Engineer\" vacancy in Frankfurt, Germany. Soft abstract city skyline or workspace silhouette, calm blue and white palette with one warm accent, generous empty space on the left for text overlay, no logos, no readable text, no people’s faces.",
+    "bannerAlt": "Banner for a Senior Backend Engineer vacancy in Frankfurt, Germany",
+    "anonymised": true,
+    "clientNameRemoved": 0
+  }
+}

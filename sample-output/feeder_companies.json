@@ -1,0 +1,55 @@
+{
+  "companyResearched": "Meridian Analytics GmbH",
+  "feederCompanies": [
+    {
+      "company": "SAP",
+      "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+      "confidence": "low",
+      "approxShare": "unknown"
+    },
+    {
+      "company": "Siemens",
+      "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+      "confidence": "low",
+      "approxShare": "unknown"
+    },
+    {
+      "company": "Bosch",
+      "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+      "confidence": "low",
+      "approxShare": "unknown"
+    },
+    {
+      "company": "Zalando",
+      "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+      "confidence": "low",
+      "approxShare": "unknown"
+    },
+    {
+      "company": "Delivery Hero",
+      "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+      "confidence": "low",
+      "approxShare": "unknown"
+    },
+    {
+      "company": "Celonis",
+      "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+      "confidence": "low",
+      "approxShare": "unknown"
+    },
+    {
+      "company": "Personio",
+      "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+      "confidence": "low",
+      "approxShare": "unknown"
+    },
+    {
+      "company": "Deutsche Telekom",
+      "evidence": "Peer company in the same sector and region (offline estimate, not verified)",
+      "confidence": "low",
+      "approxShare": "unknown"
+    }
+  ],
+  "method": "Offline mode: no web research was run. Peers were taken from a built-in sector list.",
+  "caveats": "Set ANTHROPIC_API_KEY to research where this company’s current staff actually came from."
+}

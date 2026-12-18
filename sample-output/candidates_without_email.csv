@@ -1,0 +1,11 @@
+﻿name,surname,LinkedIn URL,job title,company,work email,country,city,skills,languages
+Florian,Huber,https://www.linkedin.com/in/florian-huber-0c17-sample,Senior Backend Engineer,Deutsche Telekom,,Germany,Offenbach,Java; Kotlin; SQL; PostgreSQL; REST APIs; Docker; Elasticsearch; Terraform; Scrum,German; English
+Felix,Hartmann,https://www.linkedin.com/in/felix-hartmann-bdc7-sample,Senior Backend Engineer,Zalando,,Germany,Cologne,Java; Kotlin; SQL; Kafka; REST APIs; AWS; Docker; Kubernetes; Elasticsearch; CI/CD; Scrum; Mentoring,German; English
+Sophie,Werner,https://www.linkedin.com/in/sophie-werner-3e62-sample,Senior Backend Engineer,Zalando,,Switzerland,Bern,Java; Kotlin; PostgreSQL; Kafka; REST APIs; AWS; Docker; Kubernetes; Mentoring,German; English; French
+Felix,Schäfer,https://www.linkedin.com/in/felix-schafer-cde3-sample,Senior Backend Engineer,Siemens,,Germany,Bonn,Java; Kotlin; SQL; PostgreSQL; Kafka; REST APIs; AWS; Docker; Kubernetes; CI/CD; Stakeholder management,German; English; Hindi
+Arjun,Ionescu,https://www.linkedin.com/in/arjun-ionescu-b47d-sample,Senior Backend Engineer,Personio,,Germany,Ludwigshafen,Java; Kotlin; SQL; PostgreSQL; Kafka; AWS; Docker; Kubernetes; Elasticsearch; CI/CD; Agile,German; English
+Katharina,Schröder,https://www.linkedin.com/in/katharina-schroder-a42d-sample,Senior Backend Engineer,Celonis,,Switzerland,Basel,Java; Kotlin; PostgreSQL; Kafka; REST APIs; AWS; Docker; Terraform; CI/CD; Teamwork,German; English; French
+Mei,Yilmaz,https://www.linkedin.com/in/mei-yilmaz-e669-sample,Senior Backend Engineer,Siemens,,Switzerland,Lausanne,Java; Kotlin; SQL; REST APIs; Kubernetes; Terraform; Stakeholder management,French; English
+Moritz,Weber,https://www.linkedin.com/in/moritz-weber-d06f-sample,Backend Engineer Consultant,Personio,,Germany,Heilbronn,Java; Kotlin; SQL; PostgreSQL; REST APIs; AWS; Docker; Kubernetes,German; English
+Anna,Schröder,https://www.linkedin.com/in/anna-schroder-3db7-sample,Backend Engineer Specialist,Delivery Hero,,Switzerland,Bern,Java; Kotlin; SQL; PostgreSQL; Docker; Kubernetes; Elasticsearch; Teamwork,German; English; French; Polish
+Maximilian,Schwarz,https://www.linkedin.com/in/maximilian-schwarz-3049-sample,Lead Backend Engineer,Siemens,,Germany,Nuremberg,Java; Kotlin; SQL; PostgreSQL; Kafka; AWS; Docker; Elasticsearch; Agile,German; English
