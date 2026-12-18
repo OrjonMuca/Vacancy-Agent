@@ -17,10 +17,11 @@
 
 <form id="cmd" class="command" autocomplete="off">
   <label for="msg" class="sr">Message to the agent</label>
-  <input id="msg" name="msg" type="text" spellcheck="false" placeholder="New role: https://example.com/jobs/senior-engineer" required>
+  <textarea id="msg" name="msg" rows="1" spellcheck="false" placeholder="New role: https://example.com/jobs/senior-engineer" required></textarea>
   <button id="run" type="submit" class="primary">Run agent</button>
   <div class="cmd-extra">
     <button type="button" id="sample" class="link">Use the sample advert</button>
+    <span class="hint">If a site blocks the agent, paste the full advert text after “New role:”.</span>
     <details>
       <summary>Options</summary>
       <div class="opts">

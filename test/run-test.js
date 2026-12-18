@@ -54,6 +54,20 @@ async function scenario(name, port, env) {
     await wait(300);
     const badTxt = await (await fetch(`${base}/api/runs/${bad.id}/events`)).text();
     assert.ok(/"type":"fatal"/.test(badTxt), `${name}: input without a link is rejected with a message`);
+    // a site that answers 403 must give a clear "paste the text" message, not hang
+    const blocker = require('node:http').createServer((q, r) => { r.statusCode = 403; r.end('no'); }).listen(4020);
+    try {
+      const blocked = await (await fetch(base + '/api/runs', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message: 'New role: http://localhost:4020/samples/blocked' }) })).json();
+      await wait(400);
+      const blockedTxt = await (await fetch(`${base}/api/runs/${blocked.id}/events`)).text();
+      assert.ok(/refusing automated readers/.test(blockedTxt) && /paste/i.test(blockedTxt), `${name}: blocked site gives paste instructions`);
+    } finally { blocker.close(); }
+    // pasted advert text (with a link inside it) must work without any fetch
+    const advertText = require('node:fs').readFileSync(path.join(root, 'samples', 'advert-senior-backend.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, '\n');
+    const pasted = await (await fetch(base + '/api/runs', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message: 'New role:\n' + advertText + '\nApply at https://example.com/apply' }) })).json();
+    let pastedTxt = '';
+    for (let i = 0; i < 60 && !/"type":"end"/.test(pastedTxt); i++) { await wait(100); pastedTxt = await (await fetch(`${base}/api/runs/${pasted.id}/events`)).text(); }
+    assert.ok(!/"type":"fatal"/.test(pastedTxt) && /"id":"post","status":"done"/.test(pastedTxt), `${name}: pasted text runs all 7 steps`);
     // SSRF guard
     const ssrf = await (await fetch(base + '/api/runs', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message: 'New role: http://169.254.169.254/latest/meta-data' }) })).json();
     await wait(300);

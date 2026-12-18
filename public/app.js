@@ -217,8 +217,14 @@
   // ---------- start a run ----------
   $('#sample').addEventListener('click', () => {
     $('#msg').value = `New role: ${location.origin}/samples/advert-senior-backend.html`;
+    grow();
     $('#msg').focus();
   });
+
+  const msgBox = $('#msg');
+  const grow = () => { msgBox.style.height = 'auto'; msgBox.style.height = Math.min(msgBox.scrollHeight, 220) + 'px'; };
+  msgBox.addEventListener('input', grow);
+  msgBox.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('#cmd').requestSubmit(); } });
 
   $('#cmd').addEventListener('submit', async (e) => {
     e.preventDefault();
